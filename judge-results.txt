@@ -1,0 +1,156 @@
+=== C1 vs C2 round 1 (presented A=A) winner=A ===
+Teks A menang karena belokannya benar-benar memutar ulang seluruh cerita: dompet berisi foto Darno sendiri tahun 1994 mengubah transaksi pembukaan menjadi lingkaran kebaikan tiga puluh tahun, dan semuanya mendarat pada gambar tanpa kata — foto diselipkan di atas jantung, lampu warung dinyalakan lebih terang — bukan pada pengumuman perasaan. Secara visual ia juga paling siap dianimasikan shot demi shot: satu lokasi di tikungan KM 12, hujan, terpal, uang dilipat empat, foto hitam-putih. Teks B hangat dan utuh, dengan penutup "menuang jamu untuk dirinya sendiri" yang manis, tetapi bentuknya lebih dekat ke template yang sudah akrab (perpisahan dengan elder, konfirmasi lewat pesan foto) dan sebagian emosinya diucapkan langsung oleh pesan Ratna, bukan ditunjukkan.
+
+WINNER: A
+
+=== C1 vs C9 round 1 (presented A=A) winner=A ===
+Kedua teks sama-sama cerita utuh dengan belokan yang mendarat, tetapi Teks A membangun struktur melingkar yang lebih rapi — pembayaran berlebih di awal adalah "tanam" yang terbayar penuh oleh dompet dan foto 1994 — sementara Teks B bertumpu pada perangkat sentimental yang lebih sering ditemui (rekaman suara almarhum yang tersembunyi di benda). Teks A juga menyampaikan emosi sepenuhnya lewat tindakan dan objek (berdiri di bawah terpal, foto di saku atas jantung, lampu yang dinyalakan lebih terang) tanpa satu pun pengumuman perasaan, sedangkan Teks B sedikit "memberitahu" ("untuk pertama kalinya ayah menangis", "persis seperti yang dulu dilakukan kakek"). Untuk animasi AI, Teks A memberi shot demi shot yang sangat gambar — hujan di terpal, uang terlipat empat, foto hitam-putih sebagai flashback visual — dan ditutup citra lampu warung yang menyala lebih terang, penutup visual yang sempurna.
+
+WINNER: A
+
+=== C1 vs C12 round 1 (presented A=A) winner=A ===
+**Penilaian:** Kedua teks sama-sama cerita utuh dengan belokan yang mendarat, tetapi Teks A menang karena twist-nya — dompet yang berisi foto hitam-putih Darno muda sendiri — terasa segar dan mekanismenya cerdas, sementara Teks B mengandalkan pengenalan lewat bekas luka di leher, template melodrama yang sudah sangat akrab dan kurang logis (anak yang dipisahkan sejak bayi mengenali parut ayahnya dari belakang). Dampak emosional A sepenuhnya ditunjukkan lewat adegan konkret yang siap dianimasikan shot demi shot — hujan menetes dari ujung seng, foto dimasukkan ke saku tepat di atas jantung, lampu warung yang dinyalakan lebih terang — sedangkan B bergantung pada dialog dan kalimat penutup yang "mengumumkan" perasaan ("pulang tidak sendirian"). Teks B tetap menyentuh dan Sastro digambar dengan restraint yang bagus, tapi kebaruan premis dan kepadatan citra visual A lebih kuat untuk kompetisi animasi AI.
+
+WINNER: A
+
+=== C2 vs C9 round 1 (presented A=A) winner=A ===
+Kedua teks sama-sama lengkap dan sangat bisa digambar shot demi shot, tetapi Teks A menang karena belokan akhirnya — Mbok Sari menuang jamu untuk dirinya sendiri "pertama kalinya dalam empat puluh tahun" — adalah kejutan kecil yang membingkai ulang seluruh cerita lewat aksi, bukan pengumuman perasaan. Mbok Sari juga tokoh paling hidup di antara semua tokoh di kedua teks (rutinitas subuh, keinginan yang terungkap lewat botol terakhir yang diselipkan ke saku jaket), dengan citra pasar pagi, ulekan, koper biru, dan ojek di tikungan yang spesifik dan kaya warna untuk animasi. Teks B kuat dan adegan tangan Rian di bahu ayah menyentuh, tetapi bertumpu pada trope yang lebih sering didengar (suara orang yang sudah meninggal tersimpan di dalam benda) dengan mekanisme kaset yang agak dipaksakan, dan tangis ayah lebih condong ke sentimentalitas yang diumumkan daripada ditunjukkan.
+
+WINNER: A
+
+=== C2 vs C12 round 1 (presented A=A) winner=A ===
+**Penilaian:**
+
+Kedua teks sama-sama cerita lengkap dan mudah divisualisasikan, tetapi Teks A unggul di orisinalitas dan cara emosinya disampaikan: belokan akhir — Mbok Sari menuang jamu untuk dirinya sendiri pertama kalinya dalam empat puluh tahun — mendarat lewat aksi diam yang merekontekstualisasi seluruh cerita (empat puluh tahun membuat jamu untuk orang lain), bukan lewat pengumuman perasaan. Citranya juga sangat spesifik dan siap dianimasikan shot demi shot: ulekan subuh, kunyit-asam, botol diselipkan ke saku jaket, foto dari jendela pesawat. Teks B, meski menyentuh, bertumpu pada premis reuni kebetulan yang sudah sering dipakai dan mengumumkan emosinya secara langsung ("Saya cari Bapak sepuluh tahun", "pulang tidak sendirian"), sehingga dampaknya terasa diberitakan alih-alih ditunjukkan.
+
+WINNER: A
+
+=== C9 vs C12 round 1 (presented A=A) winner=A ===
+**Penilaian:** Kedua teks sama-sama cerita utuh dengan belokan yang mendarat, tetapi Teks A menang karena belokannya terasa lebih segar—kaset permintaan lagu radio yang tersembunyi tujuh tahun di dalam radio dan baru terungkap saat diperbaiki—sementara Teks B bertumpu pada templat reunion yang sudah akrab (anak hilang dikenali dari bekas luka). A juga mendaratkan emosinya lewat aksi fisik yang bisa digambar shot demi shot (ayah mematung, Rian memutar volume lebih besar, tangan di bahu yang meniru kakek), sedangkan B menutup dengan pengumuman perasaan ("pulang tidak sendirian") alih-alih gambar yang ditunjukkan. Adegan tunggal di meja dapur dengan close-up tangan, radio, dan wajah juga jauh lebih mudah dirender konsisten untuk animasi AI dibanding perjalanan becak lintas lokasi.
+
+WINNER: A
+
+=== C2 vs C1 round 1 (presented A=A) winner=B ===
+**Penilaian:** Keduanya lengkap dan sangat bisa digambar shot demi shot, tetapi Teks B menang karena belokannya lebih orisinal — dompet yang ternyata berisi foto Darno muda sendiri dari 1994 mengubah adegan biasa menjadi revelasi yang terasa baru, bukan template perpisahan yang sudah akrab. Dampak emosinya juga murni lewat aksi yang ditunjukkan (berdiri lama di bawah terpal, foto diselipkan di atas jantung, lampu warung yang dinyalakan lebih terang), memberi animator gambar penutup yang kuat tanpa satu kalimat pengumuman perasaan. Teks A indah dan utuh, dengan detail "menuang jamu untuk dirinya sendiri pertama kali dalam empat puluh tahun" yang menyentuh, namun rangkaian perpisahan-cucu-pesan-dari-pesawat-nya lebih dekat pada pola sentimental yang sudah sering didengar.
+
+WINNER: B
+
+=== C9 vs C1 round 1 (presented A=A) winner=B ===
+Teks B memenangkan persaingan ini: twist-nya lebih segar — Darno bukan sekadar menerima kebaikan yang kembali, tetapi berhadapan dengan foto dirinya sendiri di usia 26 yang disimpan orang asing selama tiga puluh tahun — dan seluruh emosinya mendarat lewat aksi yang bisa digambar shot demi shot (hujan menetes dari ujung seng, foto dimasukkan ke saku tepat di atas jantung, lampu warung yang dinyalakan lebih terang), bukan lewat pengumuman perasaan. Teks A menyentuh dan lengkap, tetapi bertumpu pada trope yang sudah akrab (rekaman suara orang tua yang telah tiada yang tersembunyi di benda), hanya punya satu beat utama (perbaiki radio → suara terungkap → menangis), dan sebagian mengumumkan emosinya secara langsung ("untuk pertama kalinya, ayah menangis"). Kedua tokoh B terungkap lewat tindakan — Darno dengan tarifnya dan kebiasaan bekerja di tengah hujan, pemuda buru-buru yang membayar lebih dan pergi — memberi cerita itu tekstur yang lebih hidup, meski ada ketidaksesuaian kecil (pembayar disebut "pemuda" padahal penerima bantuan 30 tahun lalu kini pasti berusia paruh baya) yang tidak menggagalkan lengkung ceritanya.
+
+WINNER: B
+
+=== C12 vs C1 round 1 (presented A=A) winner=B ===
+Teks B menang karena belokannya—penemu dompet ternyata adalah pemuda yang ia bantu gratis tiga puluh tahun lalu, dibuktikan lewat foto—terasa lebih segar daripada premis Teks A yang mengandalkan pola melodrama yang sudah akrab (anak panti kembali sebagai dokter, dikenali dari bekas luka). Dampak emosional B dibangun lewat tindakan dan citra (berdiri lama di bawah terpal, foto diselipkan di atas jantung, lampu warung yang dinyalakan lebih terang), sementara A lebih banyak "mengumumkan" perasaannya lewat dialog dan kalimat penutup. Secara visual, B juga paling siap dianimasasi shot demi shot: hujan jam lima, uang lipat empat, insert foto hitam-putih 1994, dan lampu yang memerah di senja—semuanya benda dan aksi konkret, bukan keterangan.
+
+WINNER: B
+
+=== C1 vs EXT round 1 (presented A=A) winner=A ===
+Teks A adalah cerita sungguhan yang lengkap: ada tokoh dengan keinginan kecil (Darno dan warung tambal bananya), peristiwa, dan belokan yang mendarat — dompet yang "tertinggal" berisi foto Darno sendiri umur 26, membuka bahwa pemuda tadi adalah anak yang ia bantu gratis tiga puluh tahun lalu. Dampak emosionalnya ditunjukkan lewat aksi, bukan pengumuman: foto dimasukkan "tepat di atas jantung", lampu warung dinyalakan "lebih terang dari biasanya" — dan semua adegannya sangat konkret dan bisa digambar shot demi shot (hujan jam lima, uang lipat empat, tetesan ujung seng, terpal). Teks B hanyalah dua kalimat pembuka yang menggantung — menggoda sebagai hook, tapi tanpa tokoh, peristiwa, atau akhir, sehingga kalah telak pada kriteria kelengkapan yang paling penting.
+
+WINNER: A
+
+=== C1 vs EXT round 2 (presented A=B) winner=A ===
+Teks B adalah cerita sungguhan yang lengkap: ada tokoh dengan keinginan dan kebiasaan masing-masing (pemuda yang buru-buru membayar tanpa kembalian; Darno yang diam-diam menyimpan sesuatu), peristiwa yang berbelok (dompet di bawah bangku → foto dirinya sendiri tahun 1994 → pesan "sekarang giliran saya"), dan akhir yang mendarat lewat aksi, bukan pengumuman perasaan — foto disimpan tepat di atas jantung, lampu warung diterangkan lebih terang. Semua beat-nya konkret dan bisa digambar shot demi shot: hujan di tikungan, uang lima puluh ribu dilipat empat, tetesan ujung seng, foto hitam-putih; premis "kebaikan tiga puluh tahun lalu kembali lewat dompet berisi foto diri sendiri" juga terasa segar dan spesifik. Teks A hanyalah satu baris dialog yang menggantung — menarik sebagai hook, tetapi tanpa tokoh, adegan, peristiwa, maupun akhir, sehingga tidak ada cerita yang bisa dinilai atau dianimasikan.
+
+WINNER: B
+
+=== C1 vs EXT round 3 (presented A=A) winner=A ===
+Teks A adalah cerita sungguhan yang lengkap: tokoh (Pak Darno), peristiwa (pembayaran berlebih dan dompet yang "tertinggal"), dan belokan yang mendarat penuh — foto 1994 mengungkap bahwa pemuda itu melunasi utang budi tiga puluh tahun, lalu ditutup dengan aksi konkret (foto di saku dada, lampu yang dinyalakan lebih terang) alih-alih pengumuman perasaan. Setiap momennya bisa digambar shot demi shot: hujan jam lima, terpal, uang lipat empat, foto hitam-putih di bawah bangku. Teks B hanya dua baris dialog tanpa tokoh, peristiwa, tempat, maupun belokan — menggantung sebagai fragmen, sehingga kalah di kriteria terpenting meski suaranya tajam.
+
+WINNER: A
+
+=== C1 vs EXT round 4 (presented A=B) winner=A ===
+Teks B adalah cerita sungguhan yang lengkap: ada tokoh yang kontras (Darno yang tenang, pemuda yang buru-buru), peristiwa, dan belokan yang mendarat — dompet berisi foto Darno muda tahun 1994 — lalu ditutup dengan aksi yang menunjukkan perasaan tanpa mengumumkannya: foto disimpan tepat di atas jantung, lampu warung dinyalakan lebih terang. Semua adegannya konkret dan siap dianimasikan shot demi shot (hujan jam lima, uang lima puluh ribu dilipat empat, tulisan tangan di balik foto, tetesan ujung seng), memenuhi kriteria inti kompetisi ini. Teks A hanyalah satu kalimat dialog yang menggantung — menggoda sebagai pembuka, tetapi tanpa tokoh, peristiwa, maupun akhir, sehingga gagal sebagai cerita pendek.
+
+WINNER: B
+
+=== C1 vs EXT round 5 (presented A=A) winner=A ===
+Teks A adalah cerita sungguhan yang lengkap: ada tokoh (Pak Darno), peristiwa (menambal ban di hujan), dan belokan yang mendarat — dompet berisi foto Darno muda yang mengungkap utang kebaikan tiga puluh tahun dibayar kembali — semuanya ditunjukkan lewat aksi konkret yang bisa dianimasasi shot demi shot (lembar lima puluh ribu terlipat tanpa kembalian, foto hitam-putih di saku dada, lampu warung yang dinyalakan lebih terang). Dampak emosionalnya bekerja lewat apa yang terlihat, bukan pengumuman perasaan, dan twist-nya terasa segar dalam eksekusinya meski tema "membalas kebaikan" sudah dikenal. Teks B hanyalah satu baris dialog tanpa tokoh, peristiwa, adegan, atau akhir — sebuah fragmen yang gugur di kriteria pertama, yang paling penting.
+
+WINNER: A
+
+=== C1 vs EXT round 1 (presented A=A) winner=A ===
+Teks A adalah cerita sungguhan yang utuh: ada tokoh (Pak Darno), peristiwa (transaksi, dompet tertinggal), belokan (foto 1994 dan pesan di baliknya), dan akhir yang mendarat lewat tindakan — foto disimpan di atas jantung, lampu warung dinyalakan lebih terang — semua ditunjukkan, bukan diumumkan, dan sangat mudah dipecah jadi shot demi shot (hujan sore, uang dilipat empat, close-up foto hitam-putih, tetesan ujung seng). Teks B hanyalah punchline satu kalimat: twistnya cukup tajam sebagai lelucon, tapi tidak ada tokoh yang hidup, tidak ada peristiwa yang berlangsung, dan tidak ada satu pun adegan konkret yang bisa digambar — sebagai fragmen, ia kalah dari cerita utuh sesuai kriteria pertama. Premis "kebaikan yang kembali" di Teks A memang familiar, tapi eksekusinya spesifik dan citranya orisinal, sementara Teks B tidak menawarkan apa pun untuk dianimasikan.
+
+WINNER: A
+
+=== C1 vs EXT round 2 (presented A=B) winner=A ===
+**Penilaian:**
+
+Teks B adalah cerita sungguhan yang lengkap: ada tokoh yang hidup lewat tindakan (Darno menambal ban di tengah hujan, memasang foto "tepat di atas jantung"), ada tanam-petik yang rapi (pembayaran lima puluh ribu tanpa kembalian di awal bermakna setelah dompet ditemukan), dan belokan yang mendarat pada citra visual kuat — lampu warung yang dinyalakan lebih terang. Setiap momen bisa digambar shot demi shot: dompet di bawah bangku, foto hitam-putih 1994, tulisan tangan di baliknya, hujan menetes dari ujung seng. Teks A punya kejutan punchline yang cerdas, tetapi itu adalah lelucon format yang sudah dikenal, tanpa adegan, tanpa tokoh yang terlihat, dan tanpa dunia visual untuk dianimasikan — lebih tepat disebut fragmen daripada cerita.
+
+WINNER: B
+
+=== C1 vs EXT round 3 (presented A=A) winner=A ===
+Teks A adalah cerita sungguhan yang lengkap — tokoh konkret, peristiwa, dan belokan yang mendarat lewat foto tahun 1994 — dan dampak emosinya ditunjukkan lewat aksi, bukan diumumkan: foto disimpan di saku tepat di atas jantung, lampu warung dinyalakan lebih terang dari biasa. Setiap detailnya bisa digambar shot demi shot (hujan jam lima di tikungan KM 12, uang lima puluh ribu dilipat empat, tetesan ujung seng), dan twist "kebaikan yang kembali setelah tiga puluh tahun" terasa segar lewat citra foto sang penambal sendiri di dompet orang lain. Teks B hanyalah punchline tanpa tokoh, adegan, atau sesuatu yang bisa dianimasikan — format lelucon yang sudah dikenal, bukan cerita.
+
+WINNER: A
+
+=== C1 vs EXT round 4 (presented A=B) winner=A ===
+Teks B adalah cerita sungguhan yang lengkap: tokoh dengan tarif dan kebiasaannya, peristiwa, belokan yang mendarat lewat foto hitam-putih, dan akhir yang ditunjukkan lewat aksi fisik — foto disimpan di saku jantung, lampu warung dinyalakan lebih terang — semuanya konkret dan bisa digambar shot demi shot. Teks A hanyalah punchline dari lelucon lama yang sudah dikenal: tanpa dunia visual, tanpa tokoh yang terungkap lewat tindakan, dan dampaknya datang dari pengumuman dialog, bukan dari apa yang terjadi. Untuk kompetisi animasi AI, kekayaan citra B (hujan di terpal, uang dilipat empat, dompet di bawah bangku, tulisan tangan di balik foto) memenangkan hampir semua kriteria sekaligus.
+
+WINNER: B
+
+=== C1 vs EXT round 5 (presented A=A) winner=A ===
+Teks A adalah cerita sungguhan yang lengkap: ada tokoh (Pak Darno), peristiwa (penambalan ban, pembayaran tanpa kembalian, penemuan dompet), dan belokan yang mendarat lewat foto tahun 1994 — lalu ditutup dengan aksi konkret (foto disimpan di saku dada, lampu dinyalakan lebih terang) yang menghasilkan emosi lewat apa yang ditunjukkan, bukan diumumkan. Citranya sangat bisa dianimasikan shot demi shot: hujan jam lima sore, terpal, tetesan ujung seng, foto hitam-putih, wajah Darno yang berubah saat membaca tulisan tangan. Teks B hanyalah punchline dari lelucon lama yang sudah dikenal — tanpa tokoh, tanpa adegan, tanpa apa pun yang bisa digambar — sehingga gugur di kriteria kelengkapan, orisinalitas, dan kejelasan visual.
+
+WINNER: A
+
+=== C1 vs EXT round 1 (presented A=A) winner=A ===
+Teks A adalah cerita sungguhan yang lengkap: ada tokoh dengan keinginan sederhana (Darno dan warung tambalannya), peristiwa (dompet tertinggal), dan belokan yang mendarat — foto tahun 1994 membalik makna pembayaran berlebih tadi — lalu ditutup lewat aksi, bukan pengumuman perasaan (foto diselipkan tepat di atas jantung, lampu dinyalakan lebih terang). Citranya konkret dan mudah digambar shot demi shot (hujan sore, terpal, uang lima puluh ribu dilipat empat, foto hitam-putih), dan mekanisme "kebaikan kembali" lewat foto sang penolong sendiri yang disimpan tiga puluh tahun terasa segar, bukan template. Teks B memang tajam dan penuh citra, tapi hanya fragmen deskripsi kuliner tanpa tokoh, peristiwa, maupun arc — gugur di kriteria terpenting.
+
+WINNER: A
+
+=== C1 vs EXT round 2 (presented A=B) winner=A ===
+Teks B adalah cerita sungguhan yang lengkap: ada tokoh (Pak Darno), peristiwa (penambalan ban, pembayaran berlebih, dompet tertinggal), dan belokan yang mendarat — foto 1994 yang mengungkap bahwa pemuda itu adalah orang yang pernah ditolong Darno tiga puluh tahun lalu. Dampak emosionalnya ditunjukkan, bukan diumumkan: Darno berdiri lama di bawah terpal, memasukkan foto "tepat di atas jantung", lalu menyalakan lampu lebih terang — dan seluruh adegannya (hujan jam lima, tikungan KM 12, uang dilipat empat, tetesan ujung seng) sangat konkret dan mudah dipecah menjadi shot demi shot untuk animasi. Teks A memang tajam dan penuh citra, tetapi ia adalah deskripsi rasa/makanan, bukan cerita — tanpa tokoh, tanpa peristiwa, tanpa lengkung — sehingga gugur di kriteria terpenting.
+
+WINNER: B
+
+=== C1 vs EXT round 3 (presented A=A) winner=A ===
+Teks A adalah cerita sungguhan yang lengkap: tokoh konkret (Pak Darno), peristiwa (bayaran berlebih dan dompet tertinggal), dan belokan yang mendarat — foto tahun 1994 mengubah pembayaran sederhana menjadi pengembalian budi 30 tahun, ditutup lewat aksi yang menunjukkan emosi (foto disimpan di atas jantung, lampu diterangkan) tanpa mengumumkan perasaan. Setiap beat-nya bisa digambar shot demi shot: hujan di tikungan KM 12, uang lima puluh ribu dilipat empat, tulisan tangan di balik foto hitam-putih. Teks B memang punya citra segar dan kejutan cerdas ("tin opener... duck à l'orange"), tetapi ia fragmen prosa rasa tanpa tokoh, peristiwa, maupun akhir — kalah di kriteria terpenting.
+
+WINNER: A
+
+=== C1 vs EXT round 4 (presented A=B) winner=A ===
+Teks B adalah cerita sungguhan yang lengkap: ada tokoh dengan keinginan (Darno yang bekerja di hujan), peristiwa, belokan yang memukul (dompet berisi foto Darno sendiri tahun 1994), dan akhir yang mendarat lewat tindakan — foto disimpan di atas jantung, lampu dinyalakan lebih terang — bukan lewat pengumuman perasaan. Citranya sangat konkret dan bisa dianimasasi shot demi shot (tikungan KM 12, uang dilipat empat, dompet di bawah bangku, hujan menetes dari ujung seng), dan belokan melingkar "kebaikan yang dikembalikan tiga puluh tahun kemudian" terasa segar dalam eksekusinya. Teks A memang punya citra sensorik yang tajam dan kejutan verbal yang cerdas, tetapi ia adalah observasi/fragmen kuliner tanpa tokoh, peristiwa, atau busur cerita — kalah dari cerita sungguhan menurut kriteria pertama.
+
+WINNER: B
+
+=== C1 vs EXT round 5 (presented A=A) winner=A ===
+Teks A adalah cerita utuh: ada tokoh, peristiwa (dompet tertinggal di bawah bangku), dan belokan yang mendarat — foto 1994 ternyata Darno muda sendiri — lalu ditutup dengan aksi yang menunjukkan perasaan tanpa mengumumkannya (foto disimpan tepat di atas jantung, lampu warung diterangkan lebih terang). Semua beat-nya konkret dan siap digambar shot demi shot: hujan jam lima di tikungan, uang lima puluh ribu dilipat empat, tulisan tangan di balik foto, tetesan air dari ujung seng. Teks B memang punya citra tajam dan lelucon akhir yang cerdas, tapi ia fragmen satu kalimat tanpa tokoh, peristiwa, maupun arc — gugur di kriteria terpenting.
+
+WINNER: A
+
+=== C1 vs EXT round 1 (presented A=A) winner=A ===
+Teks A adalah cerita sungguhan yang lengkap: tokoh dengan keinginan yang terlihat lewat tindakan (Darno dan tarifnya yang jujur), peristiwa, belokan yang mengejutkan (foto Darno muda tahun 1994 di dompet), dan akhir yang mendarat lewat aksi, bukan pengumuman perasaan — foto disimpan tepat di atas jantung, lampu warung dinyalakan lebih terang. Semua beat-nya konkret dan bisa digambar shot demi shot untuk animasi: hujan jam lima, terpal, uang lima puluh ribu dilipat empat, foto hitam-putih, tetesan ujung seng. Teks B memang punya twist yang cerdas, tetapi berbentuk punchline satu kalimat — tanpa adegan, tanpa tokoh yang terlihat berbuat sesuatu, tanpa citra visual yang bisa dianimasikan tanpa merekayasa sendiri — dan premisnya menyerupai format lelucon viral yang sudah dikenal, sehingga kalah pada kriteria kelengkapan cerita, kejelasan adegan, dan orisinalitas.
+
+WINNER: A
+
+=== EXT vs C1 round 1 (presented A=A) winner=B ===
+**Teks A** adalah punchline yang cerdas — kepetengan yang diukir di nisan memberi humor pahit yang mendarat — tapi hanya satu baris dialog: tidak ada peristiwa yang benar-benar terjadi di halaman, hanya skenario yang disiratkan, sehingga lebih tepat disebut lelucon daripada cerita lengkap, dan untuk animasi hanya menghasilkan satu shot. **Teks B** memenuhi kelima kriteria: dua tokoh yang berbeda dan terungkap lewat tindakan (pemuda yang buru-buru membayar tanpa kembalian; Darno yang berdiri lama di bawah terpal), belokan yang mendarat (foto 1994 mengungkap bahwa pelanggan tadi melunasi utang budi 30 tahun), emosi yang ditunjukkan bukan diumumkan (foto disimpan tepat di atas jantung, lampu warung dinyalakan lebih terang), dan setiap beat-nya konkret serta siap digambar shot demi shot — hujan jam lima, uang lima puluh ribu lipat empat, dompet di bawah bangku, tetesan ujung seng. Premis "kebaikan kembali" memang dikenal, tetapi mekanisme foto sang pendonor sendiri yang disimpan 30 tahun terasa segar, dan closing image-nya kuat secara visual untuk animasi.
+
+WINNER: B
+
+=== C1 vs EXT round 1 (presented A=A) winner=A ===
+**Penilaian:**
+
+Teks A adalah cerita sungguhan yang lengkap: tokoh konkret (Pak Darno), peristiwa (penambalan ban di hujan, dompet yang "tertinggal"), dan belokan akhir yang mendarat — dompet itu ternyata pembayaran utang budi tiga puluh tahun, dengan foto Darno muda sebagai benda tunggal yang kuat dan sangat mudah dianimasikan shot demi shot (terpal, tetesan ujung seng, foto masuk saku di atas jantung, lampu yang dinyalakan lebih terang). Dampak emosionalnya ditunjukkan lewat tindakan fisik, bukan pengumuman perasaan, dan premis "dompet palsu berisi foto sang pemberi budi sendiri" terasa segar. Teks B, meski citra rasanya tajam dan sensorik, hanyalah satu kalimat tips rasa makanan tanpa tokoh, peristiwa, maupun arc — bukan cerita, sehingga gugur di kriteria paling mendasar.
+
+WINNER: A
+
+=== EXT vs C1 round 1 (presented A=A) winner=B ===
+Teks A punya citra paling orisinal (es krim vanila + Indomie kering sejak 1987) dan suara yang tajam, tapi ia hanya logline/sepotong karakter: tidak ada peristiwa yang benar-benar terjadi, tidak ada adegan yang bisa dipecah jadi rangkaian shot, sehingga gugur di kriteria terpenting. Teks B adalah cerita sungguhan yang lengkap — tokoh dengan keinginan kecil (lima belas ribu di sore hujan), peristiwa (dompet tertinggal), belokan yang membalik waktu (foto 1994 menunjukkan Darno muda), dan akhir yang mendarat lewat tindakan, bukan pengumuman perasaan: foto disimpan "tepat di atas jantung", lampu dinyalakan lebih terang. Setiap momennya konkret dan siap dianimasikan shot demi shot — tetesan ujung seng, uang lima puluh ribu dilipat empat, tulisan tangan di balik foto — dan emosinya sampai karena ditunjukkan, bukan diceritakan.
+
+WINNER: B
+
+=== C1 vs EXT round 1 (presented A=A) winner=A ===
+Teks A adalah cerita sungguhan yang lengkap: tokoh dengan keinginan kecil yang jujur, peristiwa, belokan berupa dompet berisi foto dirinya sendiri dari 1994, dan akhir yang mendarat lewat aksi fisik — foto disimpan di atas jantung, lampu warung dinyalakan lebih terang. Semua beat-nya konkret dan bisa dianimasikan shot demi shot (hujan sore di tikungan, uang dilipat empat, tulisan tangan di balik foto), dan emosinya ditunjukkan lewat tindakan, bukan diumumkan. Teks B adalah punchline satir yang cerdas tentang metrik dan tech debt, tetapi tidak memiliki adegan, tempat, benda, maupun tokoh yang terlihat beraksi — tidak ada yang bisa digambar untuk animasi, sehingga sebagai cerita pendek ia kalah jauh dari A.
+
+WINNER: A
+
+=== EXT vs C1 round 1 (presented A=A) winner=B ===
+Teks B menang karena ia cerita sungguhan yang lengkap — tokoh, peristiwa, belokan, dan akhir yang mendarat lewat tindakan yang ditunjukkan, bukan perasaan yang diumumkan: foto 1994 diselipkan "tepat di atas jantung", lampu warung dinyalakan "lebih terang dari biasanya". Semua beat-nya konkret dan siap dianimasikan shot demi shot (hujan di tikungan, uang lima puluh ribu dilipat empat, dompet di bawah bangku), dengan lapisan halus bahwa Darno kini memungut biaya namun kebaikan tiga puluh tahun lalu tetap menemukan jalannya kembali. Teks A memang punya frasa segar dan jenaka ("said the twelfth in coffee"), tapi ia adalah punchline satu kalimat — dampaknya berhenti pada senyum tipis, tanpa arc naratif dan tanpa dunia visual yang cukup untuk sebuah animasi cerita.
+
+WINNER: B
+
